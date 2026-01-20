@@ -1,0 +1,30 @@
+/* Market Page CSS */
+.market-page h1 {
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.market-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.search-section,
+.quote-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.overview-section {
+  margin-top: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .market-content {
+    grid-template-columns: 1fr;
+  }
+}

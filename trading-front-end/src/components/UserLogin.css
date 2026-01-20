@@ -1,0 +1,8 @@
+/* Login CSS - Similar to Registration */
+.login-container {
+  max-width: 450px;
+}
+
+.login-form .form-group {
+  margin-bottom: 1.5rem;
+}

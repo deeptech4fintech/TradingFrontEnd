@@ -1,0 +1,100 @@
+/* Trading Page CSS */
+.trading-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.trading-page h1 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.balance-display {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  color: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.balance-display h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.balance-amount {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.refresh-balance {
+  margin-top: 1rem;
+}
+
+.trading-tabs {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.trading-tabs-header {
+  display: flex;
+  background-color: var(--light);
+  border-bottom: 2px solid var(--border);
+}
+
+.trading-tab {
+  flex: 1;
+  padding: 1rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+  position: relative;
+}
+
+.trading-tab:hover {
+  background-color: rgba(25, 118, 210, 0.05);
+}
+
+.trading-tab.active {
+  color: var(--primary-color);
+  background-color: var(--white);
+}
+
+.trading-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--primary-color);
+}
+
+.trading-content {
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .balance-amount {
+    font-size: 1.5rem;
+  }
+
+  .trading-content {
+    padding: 1.5rem;
+  }
+}

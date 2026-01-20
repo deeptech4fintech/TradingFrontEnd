@@ -1,0 +1,32 @@
+/* Portfolio Chart CSS */
+.portfolio-chart-container {
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  margin-top: 2rem;
+}
+
+.portfolio-chart-container h3 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.chart-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.no-data {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .chart-wrapper {
+    min-height: 300px;
+  }
+}

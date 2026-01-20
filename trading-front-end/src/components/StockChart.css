@@ -1,0 +1,101 @@
+/* Stock Chart CSS */
+.stock-chart-container {
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  margin-top: 2rem;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.chart-header h3 {
+  color: var(--primary-color);
+}
+
+.chart-controls {
+  display: flex;
+  gap: 0.5rem;
+  background-color: var(--light);
+  padding: 0.25rem;
+  border-radius: 8px;
+}
+
+.chart-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s;
+  color: var(--text-primary);
+}
+
+.chart-btn:hover {
+  background-color: rgba(25, 118, 210, 0.1);
+}
+
+.chart-btn.active {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 400px;
+  margin-top: 1rem;
+}
+
+.no-chart-data {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+}
+
+/* Recharts Custom Styling */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+.custom-tooltip {
+  background-color: var(--white);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.tooltip-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.tooltip-item {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .chart-wrapper {
+    height: 300px;
+  }
+
+  .chart-controls {
+    width: 100%;
+  }
+
+  .chart-btn {
+    flex: 1;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}
